@@ -1,0 +1,3 @@
+co.unicauca.biblioteca.plugins.persistence.csv.CsvPersistencePlugin
+co.unicauca.biblioteca.plugins.report.simple.SimpleTxtReportPlugin
+co.unicauca.biblioteca.plugins.report.simple.HtmlReportPlugin
